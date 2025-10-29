@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186003866573",
+    "project_id": "comilona-19d93",
+    "storage_bucket": "comilona-19d93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186003866573:android:4a4ce615a34e81c049ba84",
+        "android_client_info": {
+          "package_name": "com.mnb.comilona"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRMGTolAUkYvw5XnmtSYD6kYOBtFnAx1s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

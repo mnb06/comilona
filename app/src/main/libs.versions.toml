@@ -1,0 +1,11 @@
+toml
+[versions]
+# ... other versions
+recyclerview = "1.3.2"
+
+[libraries]
+# ... other libraries
+recyclerview = { group = "", name = "recyclerview", version.ref = "recyclerview" } # <-- Problem is here
+
+[plugins]
+# ... plugins
